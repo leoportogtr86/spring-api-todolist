@@ -158,3 +158,9 @@ enviar relatórios semanais de tarefas por e-mail.
 Essa lista deve fornecer uma progressão clara e gradual para aprender a construir uma API completa de cadastro de
 tarefas em Java usando Spring Boot e PostgreSQL. Ao concluir todos os exercícios, você terá uma compreensão abrangente
 de várias funcionalidades essenciais em uma aplicação real.
+
+## Configuração segura
+
+Defina DB_URL (URL JDBC do PostgreSQL), DB_USER e DB_PASSWORD no ambiente antes de iniciar. Não grave senhas em arquivos versionados. Os testes de contexto usam H2 em memória em modo PostgreSQL, sem acessar banco externo.
+
+Por padrão, a API escuta apenas em 127.0.0.1. Para publicar em rede, implemente autenticação e autorização, configure SERVER_ADDRESS intencionalmente e use credenciais próprias de menor privilégio. Se uma senha antiga tiver sido reutilizada fora deste exemplo, faça a rotação; removê-la do arquivo atual não a apaga do histórico Git.
